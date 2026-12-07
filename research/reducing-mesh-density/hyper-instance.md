@@ -4,6 +4,8 @@ The [QS Viewer](../../reports/a-game-dev-approach-to-bim.md) project helped us o
 
 Our high level goal with this research will be to create a deterministic method to hyper-instance our meshes in the scene, such that each unique object can be classified down to a handful of distinct geometries, with tunable parameters like scale, rotation and translation accounting for the rest of the finer control.
 
+In this paper, we compress the individual straight pipe geometries into one cylinder that is passed by reference, resulting in an 82% improvement in RAM utilization and 94% reduction in disk memory. The results are especially stark for large models that would otherwise need to save tens-of-thousands of individual objects.
+
 This work is influenced by the research paper ["The Unit Pipe: A Memory-Efficient Representation for Real-Time Visualization of Massive MEP Models"](https://research.chalmers.se/en/publication/549408), by Mikael Johansson and Mattias Roupé.
 
 ## Introduction
